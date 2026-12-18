@@ -165,7 +165,7 @@ To explore the full analysis and retrain the model, open [notebook.ipynb](./note
 
 ## 👤 Author
 
-**Vishal Gupta** — Data Science Enthusiast & ML Developer
+**Vishal Gupta** — AI Engineer (GenAI + Computer Vision)
 
 [![GitHub](https://img.shields.io/badge/GitHub-vishalgupta--git-181717?logo=github)](https://github.com/vishalgupta-git)
 
